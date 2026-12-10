@@ -15,7 +15,7 @@ window.PORTFOLIO_DATA = {
       "Passionate about bridging human-centered design, mechanical engineering, and the development of production-ready websites. Currently focused on mechanical design and the creation of intuitive interfaces. Open to opportunities in the field of design engineering.",
     // Isi path foto Anda di bawah ini, misal: "assets/images/portrait.jpg"
     // Jika kosong (""), portofolio menampilkan ilustrasi editorial bawaan.
-    portrait: "assets/images/Gemini_Generated_Image_n0ce5n0ce5n0ce5n.jpeg",
+    portrait: "assets/images/Gemini_Generated_Image_75o0j975o0j975o0.jpg",
     floatingLeft: {
       text: "Turning Ideas into Real Applications",
     },
